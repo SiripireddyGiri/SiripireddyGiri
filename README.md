@@ -1,30 +1,30 @@
-# Hi, I’m Siripireddy Giri 👋
+<h1 align="center">Hi, I’m Siripireddy Giri 👋</h1>
 
-I’m a software developer building tools for developers and interactive web apps. I like making things you can test as you work, from a CSS editor that plays your animation to a performance report that points back to your code.
+<p align="center">
+  <strong>Software Engineer</strong><br>
+  I build web apps and developer tools with Java, React, and TypeScript.
+</p>
 
-[LinkedIn](https://linkedin.com/in/siripireddygiri) · [Email](mailto:siripireddygirikumar3@gmail.com) · [Stack Overflow](https://stackoverflow.com/users/31691216/siripireddy-giri) · [Instagram](https://instagram.com/its_me_girikumar.s)
+<p align="center">
+  <a href="https://linkedin.com/in/siripireddygiri"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" width="35"></a>
+  &nbsp;
+  <a href="mailto:siripireddygirikumar3@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" alt="Email" width="35"></a>
+  &nbsp;
+  <a href="https://stackoverflow.com/users/31691216/siripireddy-giri"><img src="https://skillicons.dev/icons?i=stackoverflow" alt="Stack Overflow" width="35"></a>
+</p>
 
-## What I’m working on
+<h2 align="center">Tech stack</h2>
 
-- **CWV Local Inspector** — I’m building a VS Code extension that measures Core Web Vitals in Chrome and helps trace slow page loads and layout shifts to source files.
-- **Code navigation** — I’m exploring how a VS Code dashboard can help me pick up a project after time away by showing how its files and APIs fit together.
-- **[Delulu Landlord](https://delulu-landlord.onrender.com/)** — A Monopoly-style multiplayer game for 2–8 players. Buy cities, trade properties, and bid in live auctions. I use React, Node.js, and Socket.IO to keep everyone’s board in sync.
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,spring,js,ts,react,nextjs,nodejs,express,mysql,threejs,git,vscode&amp;perline=6" alt="Java, Spring, JavaScript, TypeScript, React, Next.js, Node.js, Express, MySQL, Three.js, Git and VS Code" width="330">
+</p>
 
-## Projects you can explore
+<h2 align="center">GitHub activity</h2>
 
-| Project | What it does |
-| --- | --- |
-| [Animation Arcade](https://github.com/SiripireddyGiri/Animation-Arcade) | Learn CSS animation by solving puzzles in a live editor. Each level checks your CSS as you play. |
-| [BrainRest](https://github.com/SiripireddyGiri/Brainrestall) | Get reminders to take short breaks while working in the terminal. I packaged it for Debian and [Homebrew](https://github.com/SiripireddyGiri/homebrew-brainrest). |
-| [3D Hotel Reservation](https://github.com/SiripireddyGiri/AI--Driven-3D-Hotel-Reservation-Platform-With-scalable-Services) | Explore a hotel booking interface built with Next.js, Three.js, and React Three Fiber. |
-| [Library Management](https://github.com/SiripireddyGiri/Library-Management-using-Spring-and-React) | Search a book catalog and manage book details and availability through a React interface connected to a REST API. |
-| [South Shore Times replica](https://github.com/SiripireddyGiri/SouthShoreTimes_Replication) | See how I recreated a responsive news homepage with reusable React components for headlines, articles, and navigation. |
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SiripireddyGiri&amp;theme=github_dark" alt="GitHub contributions over the past year" width="700"><br>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=SiripireddyGiri&amp;theme=github_dark" alt="Stars, commits, pull requests, issues and repositories contributed to" width="340">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=SiripireddyGiri&amp;theme=github_dark" alt="Top languages by commit" width="340">
+</p>
 
-## Technologies I use
-
-- **Languages** — TypeScript, JavaScript, Java, SQL
-- **Frontend** — React, Next.js, Vite, CSS, Three.js
-- **Backend and data** — Node.js, Express, Spring Boot, Socket.IO, MySQL
-- **Developer tools** — VS Code Extension API, Lighthouse, Puppeteer, Git
-
-I earned my Bachelor of Engineering at Vemana Institute of Technology.
+<p align="center">Bachelor of Engineering · Vemana Institute of Technology</p>
