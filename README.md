@@ -1,35 +1,30 @@
-# 👋 Hi, I'm **Siripireddy Giri**
+# Hi, I’m Siripireddy Giri 👋
 
-🚀 **Software Developer | Frontend Enthusiast**
+I’m a software developer building tools for developers and interactive web apps. I like making things you can test as you work, from a CSS editor that plays your animation to a performance report that points back to your code.
 
-I am a **passionate developer** with a strong interest in **web development**, especially in **frontend technologies**. I enjoy building **beautiful, responsive, and user-friendly web applications**.
+[LinkedIn](https://linkedin.com/in/siripireddygiri) · [Email](mailto:siripireddygirikumar3@gmail.com) · [Stack Overflow](https://stackoverflow.com/users/31691216/siripireddy-giri) · [Instagram](https://instagram.com/its_me_girikumar.s)
 
-🎓 **Bachelor of Engineering** – Vemana Institute of Technology
+## What I’m working on
 
----
+- **Web performance** — I’m building a VS Code extension that measures Core Web Vitals in Chrome and helps trace slow page loads and layout shifts to source files.
+- **Code navigation** — I’m exploring how a VS Code dashboard can help me pick up a project after time away by showing how its files and APIs fit together.
+- **Multiplayer games** — I’m using React, Node.js, and Socket.IO to keep players in sync as they trade properties and bid in live auctions.
 
-## 🌐 Connect with Me
+## Projects you can explore
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/siripireddygiri)
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/its_me_girikumar.s)
-[![Stack Overflow](https://img.shields.io/badge/StackOverflow-FE7A16?style=flat-square&logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/siripireddy-giri)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:siripireddygirikumar3@gmail.com)
+| Project | What it does |
+| --- | --- |
+| [Animation Arcade](https://github.com/SiripireddyGiri/Animation-Arcade) | Learn CSS animation by solving puzzles in a live editor. Each level checks your CSS as you play. |
+| [BrainRest](https://github.com/SiripireddyGiri/Brainrestall) | Get reminders to take short breaks while working in the terminal. I packaged it for Debian and [Homebrew](https://github.com/SiripireddyGiri/homebrew-brainrest). |
+| [3D Hotel Reservation](https://github.com/SiripireddyGiri/AI--Driven-3D-Hotel-Reservation-Platform-With-scalable-Services) | Explore a hotel booking interface built with Next.js, Three.js, and React Three Fiber. |
+| [Library Management](https://github.com/SiripireddyGiri/Library-Management-using-Spring-and-React) | Search a book catalog and manage book details and availability through a React interface connected to a REST API. |
+| [South Shore Times replica](https://github.com/SiripireddyGiri/SouthShoreTimes_Replication) | See how I recreated a responsive news homepage with reusable React components for headlines, articles, and navigation. |
 
----
+## Technologies I use
 
-## 💻 Tech Stack
+- **Languages** — TypeScript, JavaScript, Java, SQL
+- **Frontend** — React, Next.js, Vite, CSS, Three.js
+- **Backend and data** — Node.js, Express, Spring Boot, Socket.IO, MySQL
+- **Developer tools** — VS Code Extension API, Lighthouse, Puppeteer, Git
 
-[![Java](https://img.shields.io/badge/Java-%23ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)](https://www.java.com/)
-[![JavaScript](https://img.shields.io/badge/JavaScript-%23323330?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
-[![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)](https://www.mysql.com/)
-[![CSS3](https://img.shields.io/badge/CSS3-%231572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
-
----
-
-
-## ✍️ Random Developer Quote
-
-![Random Dev Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
-
-
----
+I earned my Bachelor of Engineering at Vemana Institute of Technology.
