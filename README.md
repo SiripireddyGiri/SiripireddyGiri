@@ -6,9 +6,9 @@ I’m a software developer building tools for developers and interactive web app
 
 ## What I’m working on
 
-- **Web performance** — I’m building a VS Code extension that measures Core Web Vitals in Chrome and helps trace slow page loads and layout shifts to source files.
+- **CWV Local Inspector** — I’m building a VS Code extension that measures Core Web Vitals in Chrome and helps trace slow page loads and layout shifts to source files.
 - **Code navigation** — I’m exploring how a VS Code dashboard can help me pick up a project after time away by showing how its files and APIs fit together.
-- **Multiplayer games** — I’m using React, Node.js, and Socket.IO to keep players in sync as they trade properties and bid in live auctions.
+- **[Delulu Landlord](https://delulu-landlord.onrender.com/)** — A Monopoly-style multiplayer game for 2–8 players. Buy cities, trade properties, and bid in live auctions. I use React, Node.js, and Socket.IO to keep everyone’s board in sync.
 
 ## Projects you can explore
 
